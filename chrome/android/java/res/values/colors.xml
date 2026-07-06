@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright 2014 The Chromium Authors. All rights reserved.
+     Use of this source code is governed by a BSD-style license that can be
+     found in the LICENSE file. -->
+
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Please see src/ui/android/java/res/values/colors.xml for the shared common colors. -->
+
+    <!-- ================================================================ -->
+    <!-- Material Design 3 Color System (Nova Browser brand colors)       -->
+    <!-- Brand color: a warm blue-teal, derived from MD3 tonal palette    -->
+    <!-- ================================================================ -->
+    <color name="md3_color_primary">#FF1976D2</color>           <!-- Blue 700 -->
+    <color name="md3_color_on_primary">#FFFFFFFF</color>
+    <color name="md3_color_primary_container">#FFBBDEFB</color> <!-- Blue 100 -->
+    <color name="md3_color_on_primary_container">#FF0D47A1</color> <!-- Blue 900 -->
+
+    <color name="md3_color_secondary">#FF455A64</color>         <!-- Blue Grey 700 -->
+    <color name="md3_color_on_secondary">#FFFFFFFF</color>
+    <color name="md3_color_secondary_container">#FFCFD8DC</color> <!-- Blue Grey 100 -->
+    <color name="md3_color_on_secondary_container">#FF263238</color>
+
+    <color name="md3_color_tertiary">#FF00695C</color>          <!-- Teal 800 -->
+    <color name="md3_color_on_tertiary">#FFFFFFFF</color>
+    <color name="md3_color_tertiary_container">#FFB2DFDB</color>
+    <color name="md3_color_on_tertiary_container">#FF004D40</color>
+
+    <color name="md3_color_error">#FFB00020</color>
+    <color name="md3_color_on_error">#FFFFFFFF</color>
+    <color name="md3_color_error_container">#FFFCD8DF</color>
+    <color name="md3_color_on_error_container">#FF930006</color>
+
+    <!-- MD3 Surface / Background colors -->
+    <color name="md3_color_surface">#FFFEFBFF</color>
+    <color name="md3_color_on_surface">#FF1C1B1F</color>
+    <color name="md3_color_surface_variant">#FFE7E0EC</color>
+    <color name="md3_color_on_surface_variant">#FF49454F</color>
+    <color name="md3_color_background">#FFFEFBFF</color>
+    <color name="md3_color_on_background">#FF1C1B1F</color>
+
+    <!-- MD3 Outline / Divider colors -->
+    <color name="md3_color_outline">#FF79747E</color>
+    <color name="md3_color_outline_variant">#FFCAC4D0</color>
+
+    <!-- MD3 Dark theme Surface / Background colors -->
+    <color name="md3_dark_color_surface">#FF1C1B1F</color>
+    <color name="md3_dark_color_on_surface">#FFE6E1E5</color>
+    <color name="md3_dark_color_background">#FF1C1B1F</color>
+    <color name="md3_dark_color_on_background">#FFE6E1E5</color>
+    <color name="md3_dark_color_outline">#FF938F99</color>
+
+    <!-- ================================================================ -->
+    <!-- Original Chromium colors (preserved for backward compatibility)   -->
+    <!-- ================================================================ -->
+
+    <!--  TODO(crbug.com/775198): move all hex color values to color_palette.xml  -->
+    <!-- Other colors -->
+    <color name="dark_action_bar_color">@color/google_blue_grey_900</color>
+    <color name="dark_status_bar_color">#161E21</color>
+
+    <!-- Tab Switcher Colors -->
+    <color name="tab_switcher_background">#14181C</color>
+    <color name="accessibility_tab_switcher_list_item">#252525</color>
+
+    <!-- App menu colors -->
+    <color name="update_menu_item_text_color">@color/default_red</color>
+
+    <!--  Distilled Page Prefs colors -->
+    <color name="distilled_page_prefs_selected">#999999</color>
+    <color name="distilled_page_prefs_unselected_baseline">@color/dialog_bg_color_baseline</color>
+
+    <!-- Compositor Tab Title Colors -->
+    <color name="compositor_tab_title_bar_text">@color/default_text_color_list</color>
+    <color name="compositor_tab_title_bar_text_incognito">@android:color/white</color>
+
+    <!-- Account Signin Colors -->
+    <!-- As in dimens.xml, signin uses values from the First Run Experience -->
+    <macro name="signin_head_background">@macro/default_bg_color</macro>
+    <macro name="signin_body_background">@macro/default_bg_color</macro>
+    <color name="signin_header_animation_background">@color/modern_grey_50</color>
+    <color name="signin_header_animation_line_light">#E8E9EB</color>
+    <color name="signin_header_animation_line_dark">#BDC0C5</color>
+    <color name="signin_header_animation_laptop_screen">#F4F4F4</color>
+
+    <!-- NTP and Home sheet colors. Also used on the bookmarks and recent tabs pages. -->
+    <color name="ntp_bg_incognito">@color/default_bg_color_dark</color>
+
+    <!-- Incognito NTP Colors. -->
+    <color name="incognito_emphasis">@android:color/white</color>
+
+    <!-- Overlay Panel colors -->
+    <macro name="overlay_panel_bar_background_color">@macro/default_bg_color</macro>
+
+    <!-- Find in Page colors -->
+    <color name="find_in_page_query_white_color">@android:color/white</color>
+    <color name="find_in_page_query_incognito_hint_color">@color/white_alpha_70</color>
+    <color name="find_in_page_failed_results_status_color">@color/default_red</color>
+    <color name="find_in_page_query_default_hint_color">@color/default_text_color_secondary_list</color>
+
+    <!-- App Background Colors -->
+    <color name="window_background_color">@color/default_bg_color_baseline</color>
+    <color name="navigation_bar_color">@color/default_bg_color_baseline</color>
+
+    <!-- Bookmark widget colors -->
+    <color name="bookmark_widget_pressed_highlight">@color/black_alpha_11</color>
+    <color name="bookmark_widget_background">@color/default_bg_color_baseline</color>
+
+    <!-- History Navigation UI colors -->
+    <color name="navigation_bubble_arrow">@android:color/black</color>
+
+    <!-- Scrollbar colors -->
+    <color name="default_scroll_thumb">@color/modern_grey_800_alpha_38</color>
+
+    <!-- Explore Sites colors -->
+    <color name="explore_sites_dense_tile_background_color">#00000000</color>
+
+    <!-- Offline indicator v2 colors -->
+    <color name="offline_indicator_offline_color">@android:color/black</color>
+
+    <!-- Other colors -->
+    <color name="media_viewer_bg">#000000</color>
+    <color name="image_viewer_bg">#0E0E0E</color>
+    <color name="thumbnail_placeholder_on_primary_bg" tools:ignore="UnusedResources">@color/default_bg_color_secondary</color>
+    <macro name="tab_layout_selected_tab_color">@macro/default_text_color_accent1</macro>
+    <color name="web_notification_text">#CCCCCC</color>
+
+</resources>

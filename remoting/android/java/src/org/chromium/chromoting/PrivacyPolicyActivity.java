@@ -1,0 +1,17 @@
+// Copyright 2019 The Chromium Authors. All rights reserved.
+// Use of this source code is governed by a BSD-style license that can be
+// found in the LICENSE file.
+
+package org.chromium.chromoting;
+
+/**
+ * The Activity for showing the privacy policy.
+ */
+public class PrivacyPolicyActivity extends WebViewActivity {
+    // TODO(Nova): Replace with Nova Browser privacy policy URL
+        private static final String POLICY_URL = "https://your-server.com/privacy";  // was: https://privacy.kiwibrowser.org
+
+    public PrivacyPolicyActivity() {
+        super(R.string.privacy_policy, POLICY_URL);
+    }
+}
